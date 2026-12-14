@@ -2,7 +2,7 @@ name: Lee 信息首页每日更新
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 0,9 * * *'
+    - cron: '30 8,21 * * *'
   push:
     branches: [main]
 permissions:
